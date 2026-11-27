@@ -1,12 +1,12 @@
 # 204 条真实视频提示词（优化版）
 
-共 219 条，优化于 2026-11-27。204 条为示例提示词，15 条为 li 自己的真实提示词（含 4 条通用模块）。
+共 220 条，优化于 2026-11-27。204 条为示例提示词，16 条为 li 自己的真实提示词（含 4 条通用模块）。
 
 本文件展示的是优化后的正文（optimized_body）。原文完整保留在 prompts.json 的 `original_body` 字段中，未做任何改动。
 
 优化原则：主题、场景、动作、人物、语言、分类、画幅与时长全部保留；只澄清含糊表述、补足暗含的运镜/光线/动作细节、理顺镜头顺序、去掉矛盾与废话；长度控制在原文约 1.5 倍以内。4 条通用模块（通用画质增强、真人细节增强、专业电影运镜、通用负面提示词）仅轻微润色，未并入其他提示词。
 
-改动统计：大改 18 条，轻改 180 条，近原样 21 条。
+改动统计：大改 18 条，轻改 180 条，近原样 22 条。
 
 ## 古风 / 历史（22 条）
 
@@ -1186,7 +1186,7 @@ Graduation long video in six segments: dorm wake-up montage, last lecture, thesi
 
 公益短片多段脚本（共 5 段），横屏 16:9：山村孩子夜路求学、支教老师到来、太阳能路灯安装、第一次夜自习、全村亮灯；每段情绪递进，从黑暗压抑渐至温暖明亮，中文旁白克制，结尾字幕留白，最后一镜定格在亮灯的村庄全景。
 
-## 纪实 / 风光（11 条）
+## 纪实 / 风光（12 条）
 
 ### 10. 川西高原风光
 
@@ -1271,6 +1271,22 @@ Use professional aerial cinematography, realistic atmospheric perspective, natur
 Premium nature documentary production quality, photorealistic 4K UHD, 24fps.
 
 Negative prompt: fantasy landscapes, artificial CGI appearance, oversaturated colors, unrealistic environmental physics, distorted mountains, flickering, unstable textures, low resolution, watermark, unwanted text.
+
+### 221. 张家界云海日出详细版（Zhangjiajie Sea of Clouds at Sunrise）
+
+- 语言：en｜画幅：16:9｜时长：—｜日期：2026-11-27
+
+Ultra-realistic cinematic nature documentary of Zhangjiajie's breathtaking sea of clouds at sunrise, China. Towering quartzite sandstone pillars rise dramatically through an endless ocean of drifting mist, their rugged rock surfaces covered with subtle moss, weathered textures and scattered vegetation. The first warm rays of golden sunlight slowly break through the distant mountain ridges, creating delicate volumetric light beams, natural atmospheric haze and beautiful layers of light and shadow.
+
+A tiny cable car glides slowly across the immense valley, suspended above the clouds, emphasizing the extraordinary scale and depth of the landscape. Wisps of fog wrap around the towering pillars, flowing naturally through narrow valleys and cascading between rock formations. Subtle wind movement in nearby pine trees and vegetation adds life and authenticity to the scene.
+
+Shot with an IMAX large-format cinema camera, 24mm anamorphic lens, cinematic wide establishing shot, realistic optical characteristics, natural depth of field, subtle lens breathing, delicate film grain, authentic atmospheric perspective. Slow cinematic aerial camera movement, gradually pushing forward through the mist, revealing the immense mountain landscape. Occasional time-lapse sequences of clouds flowing around the stone pillars, contrasted with smooth real-time camera movement.
+
+Professional Hollywood cinematography, natural Kodak 5219 film color science, sophisticated cinematic color grading, warm golden highlights, cool teal-blue shadows, restrained saturation, rich but realistic contrast, subtle highlight roll-off, deep atmospheric blacks, nuanced earth tones. Physically accurate sunrise lighting, realistic cloud density, true-to-life textures, extraordinary environmental detail, natural imperfections, documentary authenticity.
+
+Visually stunning yet believable, immersive, majestic, poetic and awe-inspiring. A frame from a high-budget BBC Earth documentary blended with the visual grandeur of an IMAX feature film. Photorealistic, 8K cinematic detail, no artificial CGI appearance.
+
+Negative prompt: cartoon, anime, illustration, video game graphics, artificial CGI, 3D render, plastic textures, oversaturated colors, excessive HDR, unnatural lighting, fake volumetric fog, exaggerated god rays, unrealistic cloud formations, floating rocks, distorted mountains, duplicated pillars, blurry details, excessive sharpening, oversaturated teal and orange, artificial color banding, low resolution, compression artifacts, unrealistic reflections, overprocessed image, fantasy landscape.
 
 ## 转场 / 变装（5 条）
 
