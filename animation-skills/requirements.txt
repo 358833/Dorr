@@ -1,0 +1,6 @@
+# Pip list for the Python library items (15, 18, 19).
+# Installed 2026-11-27 into .venv/: manim 0.22.1, librosa 1.0.1.
+# whisperx FAILED (torch 2.8.0 download stalled at 224.9/887.9 MB) — retry later.
+manim==0.22.1
+librosa
+whisperx==3.8.6

@@ -1,0 +1,301 @@
+{
+  "counts": {
+    "total": 20,
+    "skill_installed": 8,
+    "individual_skills_installed": 30,
+    "library_installed": 12,
+    "library_failed": 1,
+    "recorded_only": 1,
+    "api_verified": 1,
+    "skipped_paid": 1
+  },
+  "generated": "2026-11-27",
+  "items": [
+    {
+      "install": "npx skills add LottieFiles/motion-design-skill",
+      "license": "MIT",
+      "n": 1,
+      "name": "Timing, rhythm, easing, Disney 12 principles",
+      "repo": "https://github.com/LottieFiles/motion-design-skill",
+      "skill_slug": "motion-design",
+      "status": "installed",
+      "type": "skill",
+      "installed_skills": [
+        "motion-design"
+      ],
+      "installed_path": "workspace/custom-skills/<skill>/"
+    },
+    {
+      "caveat": "Free/paid boundary for CSS springs and MotionScore audits is disputed; treat audits as paid",
+      "install": "npx motion-ai",
+      "library": "npm install motion (https://github.com/motiondivision/motion, MIT)",
+      "license": "MIT (skill/installer)",
+      "n": 2,
+      "name": "Spring animation and transitions",
+      "repo": "https://github.com/motiondivision/ai-kit",
+      "skill_slug": "motion",
+      "status": "installed",
+      "type": "skill",
+      "installed_skills": [
+        "motion"
+      ],
+      "installed_path": "workspace/custom-skills/<skill>/",
+      "library_installed": "motion 14.14.0 (workspace/animation-skills/node_modules/motion)"
+    },
+    {
+      "install": "npx remotion skills add  OR  npx skills add remotion-dev/skills",
+      "license": "No separate licence file in skills repo; Remotion free up to 3 employees",
+      "n": 3,
+      "name": "Official skill for making videos",
+      "repo": "https://github.com/remotion-dev/skills",
+      "skill_slug": "remotion-skills",
+      "status": "installed",
+      "type": "skill",
+      "installed_skills": [
+        "remotion-best-practices",
+        "remotion-captions",
+        "remotion-create",
+        "remotion-docs",
+        "remotion-elements",
+        "remotion-interactivity",
+        "remotion-license",
+        "remotion-maps",
+        "remotion-markup",
+        "remotion-multimedia",
+        "remotion-render",
+        "remotion-saas",
+        "remotion-studio",
+        "remotion-upgrade"
+      ],
+      "installed_path": "workspace/custom-skills/<skill>/"
+    },
+    {
+      "install": "npx skills add lucasmarkes/hairline",
+      "library": "npm i @lucasmarkes/hairline",
+      "license": "MIT",
+      "n": 4,
+      "name": "Interactive line-drawing animation from an idea or SVG",
+      "repo": "https://github.com/lucasmarkes/hairline",
+      "skill_slug": "hairline",
+      "status": "installed",
+      "type": "skill",
+      "installed_skills": [
+        "hairline-create",
+        "hairline-adopt"
+      ],
+      "installed_path": "workspace/custom-skills/<skill>/",
+      "library_installed": "@lucasmarkes/hairline 0.5.1 (workspace/animation-skills/node_modules/@lucasmarkes/hairline)"
+    },
+    {
+      "install": "npx skills add wheresryan22/anatomy -g",
+      "license": "MIT",
+      "n": 5,
+      "name": "Machines/structures as 3D exploded diagrams",
+      "repo": "https://github.com/wheresryan22/anatomy",
+      "skill_slug": "anatomy",
+      "status": "installed",
+      "type": "skill",
+      "installed_skills": [
+        "anatomy"
+      ],
+      "installed_path": "workspace/custom-skills/<skill>/"
+    },
+    {
+      "install": "git clone https://github.com/annnguyentt/anatomy-reveal-skill ~/.claude/skills/anatomy-reveal",
+      "license": "MIT (per secondary source)",
+      "n": 6,
+      "name": "Product exploded view and highlight-moment video",
+      "repo": "https://github.com/annnguyentt/anatomy-reveal-skill",
+      "skill_slug": "anatomy-reveal",
+      "status": "installed",
+      "type": "skill",
+      "installed_skills": [
+        "anatomy-reveal"
+      ],
+      "installed_path": "workspace/custom-skills/<skill>/"
+    },
+    {
+      "caveat": "Plugin requires Scenario account/API key + paid Creative Units. 'Muse built-in' NOT verified, contradicted by Meta blog. Free alternatives: https://mesh2motion.org/ and Blender Rigify",
+      "install": "npx skills add scenario-labs/skills --skill scenario-blender-rigging (same for scenario-blender-animation)",
+      "license": "MIT (skills); GPL-3.0-or-later (plugin)",
+      "n": 7,
+      "name": "3D skeletal rigging and character animation",
+      "plugin_repo": "https://github.com/scenario-labs/blender-plugin",
+      "repo": "https://github.com/scenario-labs/skills",
+      "skill_slug": "scenario-blender-rigging",
+      "status": "installed",
+      "type": "skill (paid plugin skipped)",
+      "installed_skills": [
+        "scenario-blender-rigging",
+        "scenario-blender-animation"
+      ],
+      "installed_path": "workspace/custom-skills/<skill>/"
+    },
+    {
+      "install": "npm install three",
+      "license": "MIT",
+      "n": 8,
+      "name": "3D scenes and camera movement",
+      "repo": "https://github.com/mrdoob/three.js",
+      "status": "installed",
+      "type": "library",
+      "verified_npm_version": "0.187.0",
+      "installed_version": "three 0.187.0",
+      "installed_path": "workspace/animation-skills/node_modules/three"
+    },
+    {
+      "install": "npm install @react-three/rapier",
+      "license": "MIT (Rapier engine Apache-2.0)",
+      "n": 9,
+      "name": "Real physics for 3D",
+      "repo": "https://github.com/pmndrs/react-three-rapier",
+      "status": "installed",
+      "type": "library",
+      "verified_npm_version": "2.2.0",
+      "installed_version": "@react-three/rapier 2.2.0",
+      "installed_path": "workspace/animation-skills/node_modules/@react-three/rapier"
+    },
+    {
+      "install": "npm install @react-three/postprocessing",
+      "license": "MIT",
+      "n": 10,
+      "name": "Bloom, depth of field, cinematic effects",
+      "repo": "https://github.com/pmndrs/react-postprocessing",
+      "status": "installed",
+      "type": "library",
+      "verified_npm_version": "3.2.2",
+      "installed_version": "@react-three/postprocessing 3.2.2",
+      "installed_path": "workspace/animation-skills/node_modules/@react-three/postprocessing"
+    },
+    {
+      "install": "npm install three.quarks",
+      "license": "MIT",
+      "n": 11,
+      "name": "Particle trails and effects",
+      "repo": "https://github.com/Alchemist0823/three.quarks",
+      "status": "installed",
+      "type": "library",
+      "verified_npm_version": "0.18.0",
+      "installed_version": "three.quarks 0.18.0",
+      "installed_path": "workspace/animation-skills/node_modules/three.quarks"
+    },
+    {
+      "install": "npm install tweakpane",
+      "license": "MIT",
+      "n": 12,
+      "name": "Real-time parameter adjustment",
+      "repo": "https://github.com/cocopon/tweakpane",
+      "status": "installed",
+      "type": "library",
+      "verified_npm_version": "4.0.5",
+      "installed_version": "tweakpane 4.0.5",
+      "installed_path": "workspace/animation-skills/node_modules/tweakpane"
+    },
+    {
+      "install": "npm install gsap; npx skills add https://github.com/greensock/gsap-skills",
+      "library_repo": "https://github.com/greensock/GSAP",
+      "license": "Skills repo MIT; GSAP library standard free licence (not MIT)",
+      "n": 13,
+      "name": "Animation timeline, now completely free",
+      "repo": "https://github.com/greensock/gsap-skills",
+      "skill_slug": "gsap-skills",
+      "status": "installed",
+      "type": "skill + library",
+      "verified_npm_version": "3.15.1",
+      "installed_skills": [
+        "gsap-core",
+        "gsap-frameworks",
+        "gsap-performance",
+        "gsap-plugins",
+        "gsap-react",
+        "gsap-scrolltrigger",
+        "gsap-timeline",
+        "gsap-utils"
+      ],
+      "installed_path": "workspace/custom-skills/<skill>/",
+      "library_installed": "gsap 3.15.1 (workspace/animation-skills/node_modules/gsap)"
+    },
+    {
+      "install": "npx create-video@latest",
+      "license": "Remotion License; free up to 3 employees, paid Company License above that",
+      "n": 14,
+      "name": "Video engine using React",
+      "repo": "https://github.com/remotion-dev/remotion",
+      "status": "recorded-only",
+      "type": "library",
+      "note": "Recorded-only: engine is installed only when a video project is created with npx create-video@latest; no project was scaffolded."
+    },
+    {
+      "install": "pip install manim",
+      "license": "MIT",
+      "n": 15,
+      "name": "Diagrams, formulas, explainer animations",
+      "repo": "https://github.com/ManimCommunity/manim",
+      "status": "installed",
+      "type": "library",
+      "verified_pypi_version": "0.22.1",
+      "installed_version": "manim 0.22.1",
+      "installed_path": "workspace/animation-skills/.venv/"
+    },
+    {
+      "caveat": "Apparently unmaintained (last commit 2024-11-19 per one source); maintained alternative @lottiefiles/dotlottie-web",
+      "install": "npm install lottie-web",
+      "license": "MIT",
+      "n": 16,
+      "name": "Lightweight vector animation playback",
+      "repo": "https://github.com/airbnb/lottie-web",
+      "status": "installed",
+      "type": "library",
+      "verified_npm_version": "5.13.0",
+      "installed_version": "lottie-web 5.13.0",
+      "installed_path": "workspace/animation-skills/node_modules/lottie-web"
+    },
+    {
+      "code_repo": "https://github.com/WordPress/openverse/tree/main/packages/js/api-client",
+      "install": "No install / no key: GET https://api.openverse.org/v1/audio/?q=whoosh&license=cc0 (anonymous 20 req/min, 200/day)",
+      "license": "MIT (code); each audio file carries its own CC licence",
+      "n": 17,
+      "name": "Free SFX, ambience, music, searchable without a key",
+      "repo": "https://api.openverse.org/v1/",
+      "status": "verified (no install needed)",
+      "type": "api",
+      "verified": "API reachable 2026-11-27: HTTP 200, 240 CC0 results for q=whoosh&page_size=1; first result \"Deep Whoosh #1\" (freesound, CC0)."
+    },
+    {
+      "caveat": "pip index version output was inconclusive on 2026-11-27; re-check before installing",
+      "install": "pip install librosa",
+      "license": "ISC",
+      "n": 18,
+      "name": "Detect music beat, sync animation to the beat",
+      "repo": "https://github.com/librosa/librosa",
+      "status": "installed",
+      "type": "library",
+      "installed_version": "librosa 1.0.1",
+      "installed_path": "workspace/animation-skills/.venv/"
+    },
+    {
+      "caveat": "Transcribes + aligns; does not auto-align a pre-written script out of the box; diarization needs a Hugging Face token",
+      "install": "pip install whisperx",
+      "license": "BSD-2-Clause",
+      "n": 19,
+      "name": "Subtitle timeline auto-alignment, works in Chinese",
+      "repo": "https://github.com/m-bain/whisperX",
+      "status": "failed",
+      "type": "library",
+      "verified_pypi_version": "3.8.6",
+      "failure": "pip install failed 2026-11-27: torch 2.8.0 wheel (887.9 MB) download stalled at 224.9 MB after 6 resume attempts (network connectivity); whisperx not installed. One attempt made, not retried. Retry later in the venv: .venv/bin/pip install whisperx"
+    },
+    {
+      "install": "apt install ffmpeg / brew install ffmpeg",
+      "license": "LGPL-2.1-or-later + GPL-2.0-or-later depending on build",
+      "n": 20,
+      "name": "Export and transcoding",
+      "repo": "https://github.com/FFmpeg/FFmpeg",
+      "status": "installed (already present)",
+      "type": "library",
+      "installed_version": "ffmpeg 8.1.2"
+    }
+  ],
+  "source": "~/workspace/research_notes/github-animation-video-skills-20261126-2306/report.md",
+  "status_note": "Installed 2026-11-27 on user confirmation (computer): 30 individual skills in ~/workspace/custom-skills/ (8 skill items). Libraries installed in ~/workspace/animation-skills/: npm install (9 packages: motion 14.14.0, @lucasmarkes/hairline 0.5.1, three 0.187.0, @react-three/rapier 2.2.0, @react-three/postprocessing 3.2.2, three.quarks 0.18.0, tweakpane 4.0.5, gsap 3.15.1, lottie-web 5.13.0) and Python venv .venv (manim 0.22.1, librosa 1.0.1). FFmpeg 8.1.2 was already present. Openverse API verified reachable (HTTP 200, no install). FAILED: WhisperX (item 19) — torch 2.8.0 download stalled at 224.9/887.9 MB after 6 resume attempts. Recorded-only: Remotion engine (item 14) — install only when a video project is created. Paid Scenario Blender plugin skipped. See README.md."
+}
